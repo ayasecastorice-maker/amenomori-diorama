@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#172830">
+  <title>雨ノ森 · 山麓雨夜</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="viewer">
+    <canvas id="world" tabindex="0" aria-label="山脚便利店与林间神社的三维微缩景观。方向键旋转，加减键缩放，Home 返回全景。"></canvas>
+    <header>
+      <div class="name"><span class="stamp" aria-hidden="true">森</span><div><h1>雨ノ森</h1><p>山麓便利店与林间神社</p></div></div>
+      <div class="view-tools"><details id="detail-views"><summary class="tool">特写 <span aria-hidden="true">⌄</span></summary>
+        <div class="detail-list"><button data-view="road">路面倒影</button><button data-view="iron">雨后井盖</button><button data-view="goods">售货机陈列</button><button data-view="steps">湿石阶</button><button data-view="leaves">雨中枫叶</button></div></details>
+      <button id="rain" class="tool" aria-pressed="true" title="切换雨景"><span class="rain-mark" aria-hidden="true">☂</span><span>落雨</span><i></i></button></div>
+    </header>
+    <p class="notice" id="notice" role="status">正在布置山麓街景…</p>
+    <footer>
+      <p class="hint"><span class="mouse" aria-hidden="true"></span><span class="desk">拖动旋转 · 滚轮缩放 · 双击看细节</span><span class="touch">单指旋转 · 双指缩放和平移</span></p>
+      <nav aria-label="观察视角"><button data-view="all" aria-pressed="true">全景</button><button data-view="shop" aria-pressed="false">便利店</button><button data-view="shrine" aria-pressed="false">林间神社</button></nav>
+      <button id="orbit" class="tool" aria-pressed="false" title="自动环绕"><span class="orbit-mark" aria-hidden="true">⟳</span><span>自动环绕</span><i></i></button>
+    </footer>
+  </main>
+  <script src="vendor/three.min.js"></script>
+  <script src="vendor/reflector.js"></script>
+  <script src="vendor/area-lights.js"></script>
+  <script src="wet-road.js"></script>
+  <script src="geometry.js"></script>
+  <script src="street.js"></script>
+  <script src="delivery.js"></script>
+  <script src="store.js"></script>
+  <script src="shrine.js"></script>
+  <script src="forest.js"></script>
+  <script src="lens.js"></script>
+  <script src="viewer.js"></script>
+</body>
+</html>
