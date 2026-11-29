@@ -1,6 +1,9 @@
 # 雨ノ森 · 山麓雨夜
 
-![雨ノ森第四版全景，左侧是便利店和雨后街道，右侧是沿山势而上的鸟居、石阶与神社](docs/images/overview.png)
+<p>
+  <a href="https://ayasecastorice-maker.github.io/amenomori-diorama/"><img src="docs/images/overview.png" alt="雨ノ森第四版全景，左侧是便利店和雨后街道，右侧是沿山势而上的鸟居、石阶与神社" width="78%" align="middle"></a>
+  &nbsp;<a href="https://ayasecastorice-maker.github.io/amenomori-diorama/"><strong>在线预览 ↗</strong></a>
+</p>
 
 一个可以旋转、缩放和近看的 Three.js 微缩场景。便利店的暖色灯管与售货机的冷光映在沥青水洼里。沿着斑马线转向山坡，可以近看鸟居后的湿石阶、苔缝和枝头的枫叶。[下载第四版完整 ZIP](https://github.com/ayasecastorice-maker/amenomori-diorama/releases/download/v4/amenomori-diorama-v4.zip)
 
